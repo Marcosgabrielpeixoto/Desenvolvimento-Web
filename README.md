@@ -226,8 +226,8 @@ Após os testes, restaure a configuração do banco de desenvolvimento. Não exe
 - **Curso:** Engenharia de Software
 - **Disciplina:** Programação Web
 - **Período:** 2º semestre de 2026
-- **Professor(a):** [Preencher]
-- **Integrantes:** [Preencher nomes e matrículas]
+- **Professor(a):** Antônio Alberto
+- **Integrantes:** Marcos Gabriel Peixoto Almeida, Luanna Vitoria Benezar Viana e Hélio Nogueira da Silva
 
 ---
 
